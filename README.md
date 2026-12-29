@@ -1,4 +1,4 @@
-# DCIT 201 Assignment 2: Object-Oriented Programming Principles in PHP
+# DCIT 201 Assignment 2: Object-Oriented Programming Principles in PHP 
 
 * **Full name:** Emmanuel Boateng
 * **Student ID:** 22487579
