@@ -1,4 +1,4 @@
-# DCIT 201 Lab Scores
+# DCIT 201 Lab Scores 
 
 | Student ID | Name | Lab Score |
 | --- | --- | --- |
